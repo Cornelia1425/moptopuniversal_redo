@@ -62,21 +62,31 @@ export const teachers = [
 export const interviews = [
   {
     id: 1,
+    title: 'MOPTOP Universal: Meet Sekou',
+    url: 'https://www.youtube.com/embed/xYCVrjpP1Hc',
+  },
+  {
+    id: 2,
+    title: 'MOPTOP Universal: Meet Cebo',
+    url: 'https://www.youtube.com/embed/C3IlQjryVVw',
+  },
+  {
+    id: 3,
     title: 'MOPTOP Universal: Meet Director Buddha Stretch',
     url: 'https://www.youtube.com/embed/rucBCuhxPws',
   },
   {
-    id: 2,
+    id: 4,
     title: 'Link Interview',
     url: 'https://www.youtube.com/embed/B-SIH-4t5xU',
   },
   {
-    id: 3,
+    id: 5,
     title: 'Interview with Cebo【Summer Breeze】',
     url: 'https://www.youtube.com/embed/qOYgtl0ttrU',
   },
   {
-    id: 4,
+    id: 6,
     title: 'Interview with Buddha Stretch【Summer Breeze】',
     url: 'https://www.youtube.com/embed/3TEaWcivDs4',
   },
